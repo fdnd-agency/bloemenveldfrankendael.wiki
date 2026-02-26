@@ -14,7 +14,7 @@ Daarom is er een duidelijke behoefte aan manieren om bewoners van Amsterdam Oost
 ### Design
 Design rationale en Prototype zijn gemaakt door oud-FDND student Shauri Maigua in zijn afstudeerproject bij CMD.
 
-[Design Rationale](https://github.com/fdnd-agency/bloemenveldfrankendael/blob/main/design/design-rationele.pdf) 
+[Design Rationale](https://github.com/fdnd-agency/bloemenveldfrankendael/blob/main/design/design-rationele.pdf)  
 [Prototype](https://github.com/fdnd-agency/bloemenveldfrankendael/blob/main/design/prototype.pdf)
 
 ### Links
