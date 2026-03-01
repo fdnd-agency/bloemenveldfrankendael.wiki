@@ -7,8 +7,6 @@ Daarom is er een duidelijke behoefte aan manieren om bewoners van Amsterdam Oost
 
 **Design challenge: ontwerp en ontwikkel de website voor Het Bloemenveld Frankendael**
 
-[Project board](https://github.com/orgs/fdnd-agency/projects/105)
-
 ## Resources
 
 ### Design
