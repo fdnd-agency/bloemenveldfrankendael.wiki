@@ -21,6 +21,6 @@ Design rationale en Prototype zijn gemaakt door oud-FDND student Shauri Maigua i
 
 **Directus API endpoints**
 
-Moeten nog worden aangemaakt..
+_Moeten nog worden aangemaakt.._
 
 
