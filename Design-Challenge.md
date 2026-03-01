@@ -17,4 +17,10 @@ Design rationale en Prototype zijn gemaakt door oud-FDND student Shauri Maigua i
 [Design Rationale](https://github.com/fdnd-agency/bloemenveldfrankendael/blob/main/design/design-rationale.pdf)  
 [Prototype](https://github.com/fdnd-agency/bloemenveldfrankendael/blob/main/design/prototype.pdf)
 
+### Content 
+
+**Directus API endpoints**
+
+Moeten nog worden aangemaakt..
+
 
