@@ -7,6 +7,13 @@ Daarom is er een duidelijke behoefte aan manieren om bewoners van Amsterdam Oost
 
 **Design challenge: ontwerp en ontwikkel de website voor Het Bloemenveld Frankendael**
 
+
+## Epics semester 2
+
+### Veldverkenner
+Ontwerp en ontwikkel een interactieve veldverkenner waarbij bezoekers in verschillende zones van de Bloementuin aan de hand van opdrachten planten en bloemen kunnen ontdekken. Bij het goed maken van de opdrachten kunnen badges worden verdiend
+
+
 ## Resources
 
 ### Design
