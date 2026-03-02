@@ -29,4 +29,15 @@ _Design rationale en Prototype zijn gemaakt door oud-FDND student Shauri Maigua 
 
 _Moeten nog worden aangemaakt.._
 
+## Studentenwerk
 
+**Semester 2 - Data-Driven Web**
+
+| Naam | Sprint 8 | Sprint 9 | Sprint 10 | Sprint 11 | 
+| :----- | :----- | :----- | :----- | :----- |
+| Gijs | ... | ... | ... | ... |
+| Tin | ... | ... | ... | ... |
+| Seb | ... | ... | ... | ... |
+| Kevin | ... | ... | ... | ... |
+| Bronx | ... | ... | ... | ... |
+| Lynn | ... | ... | ... | ... |
