@@ -25,9 +25,11 @@ _Design rationale en Prototype zijn gemaakt door oud-FDND student Shauri Maigua 
 
 ### Content 
 
-**Directus API endpoints**
+#### Directus API endpoints
 
-_Moeten nog worden aangemaakt.._
+- https://fdnd-agency.directus.app/items/preludefonds_instruments
+- https://fdnd-agency.directus.app/items/preludefonds_photos
+- https://fdnd-agency.directus.app/items/preludefonds_log
 
 ## Studentenwerk
 
