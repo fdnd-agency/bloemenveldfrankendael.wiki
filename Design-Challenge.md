@@ -27,9 +27,9 @@ _Design rationale en Prototype zijn gemaakt door oud-FDND student Shauri Maigua 
 
 #### Directus API endpoints
 
-- https://fdnd-agency.directus.app/items/preludefonds_instruments
-- https://fdnd-agency.directus.app/items/preludefonds_photos
-- https://fdnd-agency.directus.app/items/preludefonds_log
+- https://fdnd-agency.directus.app/items/frankendael_news
+- https://fdnd-agency.directus.app/items/frankendael_zones
+- https://fdnd-agency.directus.app/items/frankendael_plants
 
 ## Studentenwerk
 
