@@ -43,3 +43,4 @@ _Design rationale en Prototype zijn gemaakt door oud-FDND student Shauri Maigua 
 | Kevin | ... | ... | ... | ... |
 | Bronx | ... | ... | ... | ... |
 | Lynn | ... | ... | ... | ... |
+| Yassir | ... | ... | ... | ... |
