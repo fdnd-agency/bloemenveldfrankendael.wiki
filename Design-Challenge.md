@@ -37,10 +37,12 @@ _Design rationale en Prototype zijn gemaakt door oud-FDND student Shauri Maigua 
 
 | Naam | Sprint 8 | Sprint 9 | Sprint 10 | Sprint 11 | 
 | :----- | :----- | :----- | :----- | :----- |
-| Gijs | ... | ... | ... | ... |
-| Tin | ... | ... | ... | ... |
-| Seb | ... | ... | ... | ... |
-| Kevin | ... | ... | ... | ... |
-| Bronx | ... | ... | ... | ... |
-| Lynn | ... | ... | ... | ... |
-| Yassir | ... | ... | ... | ... |
+| Bronx | [Sprint 8](https://github.com/bronxpostma13/server-side-rendering-server-side-website) | ... | ... | ... |
+| Gijs | [Sprint 8](https://github.com/gijscreator/server-side-rendering-server-side-website) | ... | ... | ... |
+| Heba | [Sprint 8](https://github.com/hebaahx/server-side-rendering-server-side-website) | ... | ... | ... |
+| Kevin | [Sprint 8](https://github.com/toasterbath0758/server-side-rendering-server-side-website) | ... | ... | ... |
+| Lynn | [Sprint 8](https://github.com/lynnvdbo/server-side-rendering-server-side-website) | ... | ... | ... |
+| Seb | [Sprint 8](https://github.com/SebBastiaans/server-side-rendering-server-side-website) | ... | ... | ... |
+| Tin | [Sprint 8](https://github.com/WebTins/server-side-rendering-server-side-website) | ... | ... | ... |
+| Yassir | [Sprint 8](https://github.com/Yassir713/server-side-rendering-server-side-website) | ... | ... | ... |
+
