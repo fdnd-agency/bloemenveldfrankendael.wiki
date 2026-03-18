@@ -28,8 +28,13 @@ _Design rationale en Prototype zijn gemaakt door oud-FDND student Shauri Maigua 
 #### Directus API endpoints
 
 - https://fdnd-agency.directus.app/items/frankendael_news
+- https://fdnd-agency.directus.app/items/frankendael_news_likes
+- https://fdnd-agency.directus.app/items/frankendael_news_comments
 - https://fdnd-agency.directus.app/items/frankendael_zones
 - https://fdnd-agency.directus.app/items/frankendael_plants
+- https://fdnd-agency.directus.app/items/frankendael_users
+- https://fdnd-agency.directus.app/items/frankendael_quest_options
+
 
 ## Studentenwerk
 
