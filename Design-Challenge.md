@@ -34,6 +34,7 @@ _Design rationale en Prototype zijn gemaakt door oud-FDND student Shauri Maigua 
 - https://fdnd-agency.directus.app/items/frankendael_plants
 - https://fdnd-agency.directus.app/items/frankendael_users
 - https://fdnd-agency.directus.app/items/frankendael_quest_options
+- https://fdnd-agency.directus.app/items/frankendael_suggestions
 
 
 ## Studentenwerk
