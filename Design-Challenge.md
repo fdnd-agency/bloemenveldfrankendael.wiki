@@ -16,10 +16,9 @@ Daarom is er een duidelijke behoefte aan manieren om bewoners van Amsterdam Oost
 [Prototype](https://github.com/fdnd-agency/bloemenveldfrankendael/blob/main/design/prototype.pdf)  
 
 _Design rationale en Prototype zijn gemaakt door oud-FDND student Shauri Maigua in zijn afstudeerproject bij CMD._
+ 
 
-### Content 
-
-#### Directus API endpoints
+### Directus API endpoints
 
 - https://fdnd-agency.directus.app/items/frankendael_news
 - https://fdnd-agency.directus.app/items/frankendael_news_likes
@@ -30,7 +29,11 @@ _Design rationale en Prototype zijn gemaakt door oud-FDND student Shauri Maigua 
 - https://fdnd-agency.directus.app/items/frankendael_quest_options
 - https://fdnd-agency.directus.app/items/frankendael_suggestions
 
+### Prototype Pleasurable UI
+* [Live website](https://pleasurable-ui-xr0z.onrender.com/)
+* [Repository](https://github.com/GijsNagtegaal/pleasurable-ui)
 
+<!--
 ## Studentenwerk
 
 **Semester 1 - Static Web**
@@ -45,4 +48,4 @@ _Design rationale en Prototype zijn gemaakt door oud-FDND student Shauri Maigua 
 | ... | [Sprint 2](...) | ... | ... | ... |
 | ... | [Sprint 2](...) | ... | ... | ... |
 | ... | [Sprint 2](...) | ... | ... | ... |
-
+-->
