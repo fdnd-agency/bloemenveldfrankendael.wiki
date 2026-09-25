@@ -49,19 +49,17 @@ _Design rationale en Prototype zijn gemaakt door oud-FDND student Shauri Maigua 
 * [Live website](https://pleasurable-ui-xr0z.onrender.com/)
 * [Repository](https://github.com/GijsNagtegaal/pleasurable-ui)
 
-<!--
 ## Studentenwerk
 
 **Semester 1 - Static Web**
 
 | Naam | Sprint 2 | Sprint 3 | Sprint 4 | Sprint 5 | 
 | :----- | :----- | :----- | :----- | :----- |
-| ... | [Sprint 2](...) | ... | ... | ... |
-| ... | [Sprint 2](...) | ... | ... | ... |
-| ... | [Sprint 2](...) | ... | ... | ... |
-| ... | [Sprint 2](...) | ... | ... | ... |
-| ... | [Sprint 2](...) | ... | ... | ... |
-| ... | [Sprint 2](...) | ... | ... | ... |
-| ... | [Sprint 2](...) | ... | ... | ... |
-| ... | [Sprint 2](...) | ... | ... | ... |
--->
+| Bounyad | [Sprint 2](https://github.com/Crazeygruy/the-client-website) | ... | ... | ... |
+| Britt | [Sprint 2](https://github.com/brittvegt/the-client-website) | ... | ... | ... |
+| Joost | [Sprint 2](https://github.com/S2108887/the-client-website) | ... | ... | ... |
+| Kevin | [Sprint 2](https://github.com/KevinZ2004/the-client-website) | ... | ... | ... |
+| Noey | [Sprint 2](https://github.com/Noeyoo26/the-client-website-sprint2) | ... | ... | ... |
+| Rabia | [Sprint 2](https://github.com/rabiaarkan/the-client-website) | ... | ... | ... |
+| Younes | [Sprint 2](https://github.com/Youneselkharraz/the-client-website) | ... | ... | ... |
+
