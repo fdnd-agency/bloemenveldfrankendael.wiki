@@ -6,7 +6,7 @@ De opdrachtgever is Olivia Langenberg, oprichter van Bloemenveld Frankendael.
 Het Bloemenveld is een bewonersinitiatief in Park Frankendael in Amsterdam Oost voor kennisdeling over biodiversiteit en een plek voor meer sociale cohesie in de buurt.
 Mariska Gunsing is projectcoördinator bij Buurtcampus Oost, een living lab van de HvA in de OBA Linnaeus. Zij zal ondersteunen bij de begeleiding van het project. Zij gaat 20 november met zwangerschapsverlof, dus is erbij tot en met sprint review 3. Daarna zal haar vervanger erbij zijn voor de rest van de sprints.
 
-## Achtergrond en aanleinding
+## Achtergrond en aanleiding
 Afgelopen jaar is er een webapplicatie voor Bloemenveld Frankendael ontwikkeld door een CMD afstudeerder en daarna doorontwikkeld door eerste jaars FDND. Dit semester werken jullie verder aan wat de vorige groep heeft gemaakt en verkennen jullie hoe de webapp kan bijdragen aan grotere betrokkenheid van de buurt bij het Bloemenveld. Jullie zullen met Olivia ook het veld in gaan zodat jullie foto’s kunnen maken van wat er groeit voor in de webapp, en om de webapp te testen. 
 
 ## Customer Journey: 
